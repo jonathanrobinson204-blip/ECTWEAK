@@ -53,12 +53,12 @@ git pull --ff-only
 git switch -c preview-vNEXT
 cp ../index.html index.html
 git diff --stat
-git add index.html ROADMAP.md
+git add index.html
 git commit -m "Publish validated JR Speed Studio preview vNEXT"
 git push -u origin preview-vNEXT
 ```
 
-Update ROADMAP.md with verified milestones and unresolved checks before committing. Open a pull request into main, review the generated app and merge only when authorized. Alternatively the authorized owner can update the existing root index.html via GitHub's file upload page on main; do not append a second full HTML file to the repo. Confirm Settings > Pages points to the existing deployment source (main/root if branch-based); do not change Pages settings unnecessarily. Check the Pages deployment in Actions and then open the public URL, reload and confirm the version label. Export important local builds before testing updates; don't clear site data merely to refresh the cache.
+Record verified milestones and unresolved checks in private development records before committing. Open a pull request into main, review the generated app and merge only when authorized. Alternatively the authorized owner can update the existing root index.html via GitHub's file upload page on main; do not append a second full HTML file to the repo. Confirm Settings > Pages points to the existing deployment source (main/root if branch-based); do not change Pages settings unnecessarily. Check the Pages deployment in Actions and then open the public URL, reload and confirm the version label. Export important local builds before testing updates; don't clear site data merely to refresh the cache.
 
 ## Roll back
 
@@ -73,4 +73,4 @@ git commit -m "Restore tested V1.0.20 preview"
 git push origin main
 ```
 
-Avoid force-pushes or history rewrites. Record rollback in ROADMAP.md and verify deployment. Future incremental patches must start from the exact preceding source checkpoint; never patch generated HTML as the master source.
+Avoid force-pushes or history rewrites. Record rollback in private development records and verify deployment. Future incremental patches must start from the exact preceding source checkpoint; never patch generated HTML as the master source.
