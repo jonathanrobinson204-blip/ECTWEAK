@@ -3,7 +3,7 @@
 
 [Launch the web application](https://jonathanrobinson204-blip.github.io/ECTWEAK/) · [Published releases](https://github.com/jonathanrobinson204-blip/ECTWEAK/releases) · [Report an issue or share feedback](https://github.com/jonathanrobinson204-blip/ECTWEAK/issues)
 
-**Current development preview: V1.0.22** · [Applying updates](UPDATE.md)
+**Current development preview: V1.0.28** · [Applying updates](UPDATE.md)
 
 ## About the project
 
@@ -39,7 +39,7 @@ Modified forced-induction output is not presently validated. The Hellcat is a re
 
 ## Development snapshot
 
-**V1.0.22 development preview** — committed to the Pages source on `main`; not a formal tagged release.
+**V1.0.28 experimental preview** — cylinder-filling and reverse-flow research model, not a formal tagged release. V1.0.22 is the prior comparison baseline. Some NA presets lack suitable reference flow data and use empirical response instead.
 
 | Catalog category | Entries |
 | --- | ---: |
@@ -62,7 +62,7 @@ A selected nine-case V1.0.8 development scoring set (125 matched-RPM comparisons
 
 V1.0.10 recorded 207/207 catalog installation/restoration checks, 1,796 numerical checks and 800 randomized builds. Passing software tests does not establish dyno accuracy.
 
-Known limitations include SDPC 5.7 and some LS2 cam predictions, incomplete factory cam phasing data, intake resonance and crossover behavior, and limited independent validation of newly added stroker and header entries. The separate experimental gas-exchange solver was removed from the distributed app and preserved in the development archive. Factory curve inheritance and upper-RPM cylinder filling remain major research priorities.
+Known limitations include SDPC 5.7 and some LS2 cam predictions, incomplete factory cam phasing data, intake resonance and crossover behavior, and limited independent validation of newly added stroker and header entries. The separate experimental gas-exchange solver was removed from the distributed app and preserved in the development archive. Factory curve inheritance, upper-RPM cylinder filling, valve-event timing and reference conditions remain unresolved. The experimental model is not independently validated to 1–2% across the RPM range.
 
 ## Research references
 
