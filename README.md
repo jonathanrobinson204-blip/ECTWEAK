@@ -3,7 +3,7 @@
 
 [Launch the web application](https://jonathanrobinson204-blip.github.io/ECTWEAK/) · [Published releases](https://github.com/jonathanrobinson204-blip/ECTWEAK/releases) · [Report an issue or share feedback](https://github.com/jonathanrobinson204-blip/ECTWEAK/issues)
 
-**Current development preview: V1.0.22** · [Development roadmap](ROADMAP.md) · [Applying updates](UPDATE.md)
+**Current development preview: V1.0.22** · [Applying updates](UPDATE.md)
 
 ## About the project
 
@@ -77,19 +77,6 @@ Representative published test sources informing development:
 - [Katech 6.4 Hemi cylinder head flow data](https://katechengines.com/files/6-4_hemi_sales_sheet.jpg)
 
 These are reference sources, not endorsements or affiliations. Manufacturer claims, measured data and estimated simulation parameters are distinct.
-
-## Development roadmap
-
-[Track current milestones and engineering progress in ROADMAP.md](ROADMAP.md).
-
-- Improve matched-baseline camshaft and cylinder-filling predictions, particularly Hemi combinations.
-- Flag VVT platforms and document cam-specific phaser limiter/lockout requirements.
-- Improve intake resonance, exhaust scavenging and duration-dependent powerband behavior.
-- Validate complete engine combinations against previously unseen measured dyno curves.
-- Develop an independent acoustic model without destabilizing production dyno calculations.
-- Continue improving mobile usability, build comparisons and catalog coverage.
-
-The development target is approximately 3–5% error on comparable measured engine combinations, with separate checks for curve shape and RPM-band averages. That target has not yet been demonstrated universally.
 
 ## Feedback
 
