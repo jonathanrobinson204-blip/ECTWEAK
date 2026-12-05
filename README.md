@@ -3,6 +3,8 @@
 
 [Launch the web application](https://jonathanrobinson204-blip.github.io/ECTWEAK/) · [Published releases](https://github.com/jonathanrobinson204-blip/ECTWEAK/releases) · [Report an issue or share feedback](https://github.com/jonathanrobinson204-blip/ECTWEAK/issues)
 
+**Current development preview: V1.0.22** · [Development roadmap](ROADMAP.md) · [Applying updates](UPDATE.md)
+
 ## About the project
 
 JR Speed began as an interactive camshaft design and visualization tool. It has grown into a lightweight, browser-based engine development studio intended to help enthusiasts and engine builders explore how changes to geometry, valve timing, cylinder heads and induction affect an engine's behavior.
@@ -37,16 +39,16 @@ Modified forced-induction output is not presently validated. The Hellcat is a re
 
 ## Development snapshot
 
-**V1.0.10 candidate** — development baseline, not a statement that this version is deployed on GitHub Pages or published as a release.
+**V1.0.22 development preview** — committed to the Pages source on `main`; not a formal tagged release.
 
 | Catalog category | Entries |
 | --- | ---: |
-| Camshafts | 72 |
-| Cylinder heads | 29 |
-| Intake manifolds | 38 |
+| Camshafts | 80 |
+| Cylinder heads | 30 |
+| Intake manifolds | 45 |
 | Headers | 46 |
 | Stroker kits | 22 |
-| **Total** | **207** |
+| **Total** | **223** |
 
 The catalog includes references from manufacturers such as BTR, SDPC, Katech, MMX, Eagle, Holley, FAST, Kooks and American Racing Headers. Counts describe application entries rather than necessarily unique part numbers. Listing a component does not establish verified fitment or a guaranteed power gain.
 
@@ -60,7 +62,7 @@ A selected nine-case V1.0.8 development scoring set (125 matched-RPM comparisons
 
 V1.0.10 recorded 207/207 catalog installation/restoration checks, 1,796 numerical checks and 800 randomized builds. Passing software tests does not establish dyno accuracy.
 
-Known limitations include SDPC 5.7 and some LS2 cam predictions, incomplete factory cam phasing data, intake resonance and crossover behavior, and limited independent validation of newly added stroker and header entries. The separate experimental gas-exchange model remains frozen while the production model is refined.
+Known limitations include SDPC 5.7 and some LS2 cam predictions, incomplete factory cam phasing data, intake resonance and crossover behavior, and limited independent validation of newly added stroker and header entries. The separate experimental gas-exchange solver was removed from the distributed app and preserved in the development archive. Factory curve inheritance and upper-RPM cylinder filling remain major research priorities.
 
 ## Research references
 
@@ -77,6 +79,8 @@ Representative published test sources informing development:
 These are reference sources, not endorsements or affiliations. Manufacturer claims, measured data and estimated simulation parameters are distinct.
 
 ## Development roadmap
+
+[Track current milestones and engineering progress in ROADMAP.md](ROADMAP.md).
 
 - Improve matched-baseline camshaft and cylinder-filling predictions, particularly Hemi combinations.
 - Flag VVT platforms and document cam-specific phaser limiter/lockout requirements.
